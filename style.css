@@ -14,7 +14,7 @@
     body{
       margin:0;
       font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
-      background:url(../pexels-pixabay-209831.jpg);
+      background:url(../Weather/pexels-pixabay-209831.jpg);
       background-repeat: no-repeat;
       background-size: cover;
       color:#0f172a;
@@ -23,7 +23,7 @@
       padding:1rem;
     }
     .app{
-      background: url(../pexels-pixabay-209831.jpg);
+      background: url(../Weather/pexels-pixabay-209831.jpg);
       box-shadow: rgba(238, 235, 235, 0.959) 0px 5px 15px;
       background-repeat: no-repeat;
       background-size: cover;
