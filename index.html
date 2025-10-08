@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather App — OpenWeatherMap Demo</title>
+  <meta name="description" content="Responsive, accessible single-page weather app using OpenWeatherMap free API" />
+  <link rel="stylesheet" href="../style.css" type="text/css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header>
+      <h1>Sasa Weather<span aria-hidden="true"> </span> <small class="sr-only">OpenWeatherMap demo</small></h1>
+
+      <div class="controls" role="region" aria-label="Search and controls">
+        <form id="searchForm" class="search" role="search" aria-label="Search city">
+          <label for="q" class="sr-only">City name</label>
+          <input id="q" name="q" type="search" inputmode="search" autocomplete="off" placeholder="Search city (e.g. London)" aria-label="Search city by name" />
+          <button type="submit" id="searchBtn">Search</button>
+        </form>
+
+        <button id="geoBtn" class="geo" title="Use my location" aria-label="Use my location to get weather">Use my location</button>
+
+        <div class="unit-toggle" role="tablist" aria-label="Temperature units">
+          <button id="cBtn" role="tab" aria-selected="true" class="active">°C</button>
+          <button id="fBtn" role="tab" aria-selected="false">°F</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <p id="status" class="status" aria-live="polite">Enter a city or use your location.</p>
+
+      <div class="grid">
+        <section id="current" class="card" aria-live="polite" aria-label="Current weather" hidden>
+          <div class="left">
+            <img id="icon" class="icon" alt="weather icon" src="" />
+            <div>
+              <div id="temp" class="temp">--</div>
+              <div id="desc" class="meta">--</div>
+            </div>
+          </div>
+          <div class="details" style="flex:1">
+            <div><strong id="city">City, Country</strong> <span id="localTime" class="meta">—</span></div>
+            <div class="meta">Feels like: <span id="feels">--</span> · Humidity: <span id="humidity">--</span>% · Wind: <span id="wind">--</span> m/s</div>
+            <div class="meta">Weather ID: <span id="wId">—</span></div>
+          </div>
+        </section>
+
+        <aside id="forecastCard" class="card" hidden>
+          <div style="width:100%">
+            <strong>Forecast</strong>
+            <div id="forecast" class="forecast" aria-label="Multi-day forecast"></div>
+          </div>
+        </aside>
+      </div>
+
+    </main>
+
+    <footer>All Rights Reserved to Sasa Weather © 2025  </footer>
+  </div>
+
+  <script src="../app.js">
+  </script>
+</body>
+</html>
